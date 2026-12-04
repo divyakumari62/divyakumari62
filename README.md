@@ -1,16 +1,32 @@
-## Hi there 👋
+# Divya Kumari
 
-<!--
-**divyakumari62/divyakumari62** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Student | Aspiring Software Developer | Data & Technology Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Tech student interested in software development, data analytics, and exploring new technologies. I enjoy building practical projects, learning new skills, and turning ideas into working applications.
+
+### About Me
+
+- Currently pursuing B.Tech.
+- Interested in Python, Data Analytics, Machine Learning, and Web Development.
+- Exploring software development and real-world applications.
+- Continuously learning and improving my technical skills.
+
+### Technical Skills
+
+**Programming:** Python, C
+
+**Data & Analytics:** Pandas, Excel, Power BI
+
+**Web Development:** HTML, CSS, JavaScript, WordPress
+
+
+### Connect With Me
+
+- **GitHub:** [@divyakumari62](https://github.com/divyakumari62)
+- **LinkedIn:** (https://www.linkedin.com/in/divya-kumari-425322350/)
+
+---
+
+*Always learning. Always building. Always improving.*
